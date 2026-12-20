@@ -1,0 +1,11 @@
+
+- Pull a QuickBooks Online estimate (OAuth2), or **upload a QuickBooks-exported estimate PDF**
+- Review extracted line items in a fully editable table before anything is saved
+- Classify each line as **material** or **labor**
+- Generate **two branded PDF invoices** from one estimate
+- A configurable invoice disclaimer and a quote disclaimer, set once and printed on every invoice
+- An internal **cost and profit calculator** per project (never shown to customers)
+- **Manual project creation**, including adding line items by hand
+- A **Leads tab** for prospects and follow-ups
+- Change Password
+- Hosted privacy policy and EULA pages (required for QuickBooks production approval)
